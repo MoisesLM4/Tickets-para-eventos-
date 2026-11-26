@@ -1,0 +1,14 @@
+REVISION DE LA BASE ENTRADAS PERU
+
+- Se revisó README.md y el esquema de las migraciones existentes.
+- No existía una migración con los 5 procedimientos solicitados: los 15 se crean en la migración incluida.
+- El esquema existente ya contiene users, events, ticket_types, orders, order_items y tickets; no se agrega ninguna tabla.
+- Se conservan las vistas Blade, rutas, .env, modelos, seeders y contraseñas demo originales.
+- Registro, login, verificación Gmail, cambio de rol, catálogo, detalle, alta/edición/borrado de eventos, compra, listado y validación de tickets quedan conectados a CALL.
+- El hash de verificación Gmail es bcrypt de Laravel; por eso PHP valida el código con Hash::check y luego CALL sp_verificar_codigo_gmail confirma y consume la verificación. No se compara bcrypt desde MySQL.
+- sp_cambiar_contrasena recibe un hash ya generado por Laravel (Hash::make); no almacena contraseñas en texto plano.
+
+Instalación: copia la migración y los controladores en las rutas correspondientes y ejecuta:
+php artisan migrate
+
+No ejecutes migrate:fresh si quieres conservar los datos actuales.

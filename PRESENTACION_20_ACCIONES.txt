@@ -1,0 +1,28 @@
+ENTRADAS PERU - GUION RAPIDO DE PRESENTACION
+
+1. Encender Apache y MySQL en XAMPP.
+2. Abrir VS Code y ejecutar: php artisan serve
+3. Entrar a http://127.0.0.1:8000
+4. Mostrar catálogo.
+5. Buscar un evento.
+6. Filtrar por ciudad/categoría.
+7. Abrir detalle.
+8. Iniciar sesión como organizador.
+9. Crear evento.
+10. Subir imagen o usar imagen aleatoria.
+11. Crear tipo de entrada.
+12. Editar evento.
+13. Publicarlo.
+14. Pasarlo a borrador.
+15. Cancelarlo.
+16. Eliminar un evento sin ventas.
+17. Iniciar sesión como cliente.
+18. Comprar entradas y mostrar ticket.
+19. Validar ticket con usuario autorizado.
+20. Entrar como administrador y mostrar usuarios, roles y moderación.
+
+AL CERRAR:
+- Stop MySQL.
+- Stop Apache.
+- Esperar a que ambos queden detenidos.
+- Cerrar XAMPP.
